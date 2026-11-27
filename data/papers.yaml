@@ -62,6 +62,7 @@
     - "Guillem Gordo-i-Bach"
   status: "work in progress"
   status_detail: "Supported by the Keynes Fund (£2,000)"
+  description: "Studies how financial markets respond to presidential vocal tone."
   tags:
     - "text analysis"
     - "political economy"
